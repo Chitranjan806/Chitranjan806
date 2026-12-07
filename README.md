@@ -13,7 +13,7 @@ Edit the text below as your role, research, and projects evolve.
 <h1 align="center">Hi, I'm Chitranjan Gupta 👋</h1>
 
 <p align="center">
-  <strong>Data Science  ·  Data Analytics  ·  Business Intelligence  ·  Machine Learning</strong>
+  <strong>Data Science  ·  Analytics  ·  Business Intelligence  ·  Machine Learning  ·  Artificial Intelligence</strong>
 </p>
 
 <p align="center">
