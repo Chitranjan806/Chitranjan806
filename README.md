@@ -136,15 +136,6 @@ Writing analysis code, working with repositories, and translating business quest
 
 ## 🚀 Selected projects
 
-### ⚡ Energy price forecasting
-
-Exploring energy-price forecasting through an academic data science project, using hourly observations from January 2023 to October 2024.
-
-`Time series` `Forecasting` `Data analysis`
-
-[Explore the repository →](https://github.com/Chitranjan806/Energy-Prices-Forecasting)
-
-
 ### 🛒 Retail Customer Intelligence Platform
 
 An end-to-end data engineering and analytics engineering platform that transforms 1.06 million retail transactions into reliable, business-ready customer intelligence.
@@ -154,6 +145,15 @@ Built with **Python, Snowflake, SQL, dbt, and PyArrow**, the project includes sc
 `Data engineering` `Analytics engineering` `Snowflake` `dbt` `Customer analytics`
 
 [Explore the repository →](https://github.com/Chitranjan806/retail-customer-intelligence-platform)
+
+### ⚡ Energy price forecasting
+
+Exploring energy-price forecasting through an academic data science project, using hourly observations from January 2023 to October 2024.
+
+`Time series` `Forecasting` `Data analysis`
+
+[Explore the repository →](https://github.com/Chitranjan806/Energy-Prices-Forecasting)
+
 
 <!--
 
