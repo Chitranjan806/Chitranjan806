@@ -145,13 +145,15 @@ Exploring energy-price forecasting through an academic data science project, usi
 [Explore the repository →](https://github.com/Chitranjan806/Energy-Prices-Forecasting)
 
 
-### 🛡️ On-time insurance premium deposits
+### 🛒 Retail Customer Intelligence Platform
 
-Predicting timely premium payments by policyholders: an insurance analytics project connecting predictive modelling with a practical business question.
+An end-to-end data engineering and analytics engineering platform that transforms 1.06 million retail transactions into reliable, business-ready customer intelligence.
 
-`Insurance analytics` `Predictive modelling` `CatBoost`
+Built with **Python, Snowflake, SQL, dbt, and PyArrow**, the project includes schema validation, Parquet-based ingestion, transactional MERGE loading, RBAC security, modular dbt transformations, 42 automated data quality tests, and a planned RFM segmentation and Streamlit dashboard layer.
 
-[Explore the repository →](https://github.com/Chitranjan806/Predicting-On-Time-Premium-Deposits)
+`Data engineering` `Analytics engineering` `Snowflake` `dbt` `Customer analytics`
+
+[Explore the repository →](https://github.com/Chitranjan806/retail-customer-intelligence-platform)
 
 <!--
 
